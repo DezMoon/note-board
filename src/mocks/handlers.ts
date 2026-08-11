@@ -13,22 +13,22 @@ const seedNotes: MockNote[] = [
     id: 'n-1',
     title: 'Welcome to the Note Board',
     bodyHtml:
-      '<p>This is a sample note. Your <code>&lt;note-board&gt;</code> component will load, create, edit, reorder and delete notes like this one against the mocked API.</p>',
+      '<p>"best note board in the world."</p>',
     order: 1,
     updatedAt: new Date().toISOString(),
   },
   {
     id: 'n-2',
-    title: 'Drag me',
-    bodyHtml: '<p>Reorder notes by dragging. Persist the new order through the API.</p>',
+    title: 'Drag the note',
+    bodyHtml: '<p>"Move up or down.".</p>',
     order: 2,
     updatedAt: new Date().toISOString(),
   },
   {
     id: 'n-3',
-    title: 'Edit me',
+    title: 'Edit the note',
     bodyHtml:
-      '<p>Switch a note into edit mode to edit with TipTap. Output is sanitized with DOMPurify before it is saved and rendered.</p>',
+      '<p>"lunch time.".</p>',
     order: 3,
     updatedAt: new Date().toISOString(),
   },
